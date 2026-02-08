@@ -1,0 +1,193 @@
+.writer-container {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.writer-nav {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 30px;
+  align-items: center;
+  gap: 15px;
+}
+
+.btn-publish {
+  background-color: #1a8917;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-publish:hover {
+  background-color: #156d12;
+  transform: translateY(-1px);
+}
+
+.btn-profile {
+  color: #292929;
+  text-decoration: none;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #e0e0e0;
+  transition: all 0.2s ease;
+}
+
+.btn-profile:hover {
+  border-color: #292929;
+  background-color: #fafafa;
+}
+
+.editor-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.input-title {
+  font-family: 'Charter', 'Georgia', serif;
+  font-size: 42px;
+  font-weight: normal;
+  border: none;
+  border-bottom: 1px solid transparent;
+  outline: none;
+  width: 100%;
+  color: #292929;
+  background: transparent;
+  padding: 10px 0;
+  margin-bottom: 10px;
+  transition: border-bottom 0.2s;
+}
+
+.input-title:focus {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.input-title::placeholder {
+  color: #b3b3b1;
+}
+
+/* Choice Divider / Upload Button area */
+.input-choice-divider {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.btn-upload-pdf {
+  background: white;
+  border: 1px solid #e0e0e0;
+  color: #757575;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease;
+}
+
+.btn-upload-pdf:hover {
+  border-color: #292929;
+  color: #292929;
+  background: #fafafa;
+}
+
+/* PDF Preview Card */
+.pdf-preview-card {
+  display: flex;
+  align-items: center;
+  background: #f9f9f9;
+  border: 1px solid #eee;
+  padding: 15px;
+  border-radius: 8px;
+  gap: 15px;
+  animation: fadeIn 0.3s ease;
+}
+
+.pdf-icon {
+  background: #ff3e3e;
+  color: white;
+  font-weight: bold;
+  font-size: 12px;
+  padding: 8px 10px;
+  border-radius: 4px;
+}
+
+.pdf-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.pdf-name {
+  font-weight: 500;
+  color: #292929;
+  font-size: 14px;
+  word-break: break-all;
+}
+
+.pdf-size {
+  font-size: 12px;
+  color: #757575;
+  margin-top: 2px;
+}
+
+.btn-remove-pdf {
+  background: none;
+  border: none;
+  font-size: 24px;
+  color: #999;
+  cursor: pointer;
+  padding: 0 10px;
+  line-height: 1;
+}
+
+.btn-remove-pdf:hover {
+  color: #292929;
+}
+
+.content-area {
+  font-family: 'Charter', 'Georgia', serif;
+  font-size: 21px;
+  line-height: 1.58;
+  color: #292929;
+  border: none;
+  outline: none;
+  width: 100%;
+  min-height: 50vh;
+  resize: none;
+  background: transparent;
+  margin-top: 10px;
+}
+
+.content-area::placeholder {
+  color: #b3b3b1;
+}
+
+/* File Upload Hidden Input */
+.file-input {
+  display: none;
+}
